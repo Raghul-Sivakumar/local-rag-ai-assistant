@@ -19,8 +19,6 @@ The LLM then generates the final answer based on the retrieved context.
 
 
 🧠 System Architecture
-
-
                  PDF Document
                       │
                       ▼
