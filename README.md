@@ -58,7 +58,7 @@ The LLM then generates the final answer based on the retrieved context.
                 Final Answer
 
 
-## 🛠️ Technologies Used
+🛠️ Technologies Used
 
 | Technology            | Purpose                           |
 | --------------------- | --------------------------------- |
@@ -92,7 +92,3 @@ local-rag/
 
 👨‍💻 Author - Raghul
 AI/ML Enthusiast | Generative AI | RAG | Local LLMs | Python
-
-
-```
-```
