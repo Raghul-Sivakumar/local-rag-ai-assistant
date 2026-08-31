@@ -1,15 +1,15 @@
  Local RAG AI Assistant
 
-A locally running **Retrieval-Augmented Generation (RAG)** system that allows a Large Language Model (LLM) to answer questions using information retrieved from a PDF knowledge base.
+A locally running *Retrieval-Augmented Generation (RAG)* system that allows a Large Language Model (LLM) to answer questions using information retrieved from a PDF knowledge base.
 
-This project uses a **Probability and Statistics** document as its knowledge source and combines document retrieval with a locally running **Llama 3.2** model through **Ollama**.
+This project uses a *Probability and Statistics* document as its knowledge source and combines document retrieval with a locally running *Llama 3.2* model through *Ollama*.
 
 
 📌 Project Overview
 
 Large Language Models can generate answers from their pre-trained knowledge, but they may not know the contents of a specific document.
 
-This project solves that problem using **Retrieval-Augmented Generation (RAG)**.
+This project solves that problem using *Retrieval-Augmented Generation (RAG)*.
 
 The PDF document is processed, divided into smaller chunks, converted into vector embeddings, and stored in a vector database.
 
@@ -19,43 +19,10 @@ The LLM then generates the final answer based on the retrieved context.
 
 
 🧠 System Architecture
-                 PDF Document
-                      │
-                      ▼
-              Text Extraction
-                      │
-                      ▼
-                Text Chunking
-                      │
-                      ▼
-            Sentence Transformer
-                      │
-                      ▼
-             Vector Embeddings
-                      │
-                      ▼
-                  ChromaDB
-                      │
-                      │
-                User Question
-                      │
-                      ▼
-             Question Embedding
-                      │
-                      ▼
-              Semantic Search
-                      │
-                      ▼
-          Relevant Document Chunks
-                      │
-                      ▼
-             Context + Question
-                      │
-                      ▼
-             Ollama / Llama 3.2
-                      │
-                      ▼
-                Final Answer
+
+PDF → Text Extraction → Chunking → Embeddings → ChromaDB
+
+Question → Semantic Search → Relevant Context → Llama 3.2 → Answer
 
 
 🛠️ Technologies Used
